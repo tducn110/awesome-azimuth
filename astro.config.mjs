@@ -4,10 +4,12 @@ import starlight from '@astrojs/starlight';
 
 // https://astro.build/config
 export default defineConfig({
+	site: 'https://tducn110.github.io',
+	base: '/awesome-azimuth',
 	integrations: [
 		starlight({
 			title: 'Finance Tracker Docs',
-			social: [{ icon: 'github', label: 'GitHub', href: 'https://github.com/tducn/finance-for-me-local' }],
+			social: [{ icon: 'github', label: 'GitHub', href: 'https://github.com/tducn110/Tracker_yourMoney' }],
 			sidebar: [
 				{
 					label: 'Project Documentation',
