@@ -1,0 +1,36 @@
+---
+title: Finance Tracker Knowledge Base
+description: Centralized documentation for the Finance Tracker V3 project.
+template: splash
+hero:
+  tagline: Kiến thức, quy trình và hướng dẫn cho dự án Finance Tracker.
+  image:
+    file: ../../assets/houston.webp
+  actions:
+    - text: Bắt đầu đọc tài liệu
+      link: /doc/readme/
+      icon: right-arrow
+    - text: Xem Roadmap
+      link: /doc/tasks/roadmap/
+      icon: rocket
+      variant: minimal
+---
+
+import { Card, CardGrid } from '@astrojs/starlight/components';
+
+## Khám phá tài liệu
+
+<CardGrid stagger>
+	<Card title="Cốt lõi (Wiki)" icon="open-book">
+		Tìm hiểu về kiến trúc hệ thống, schema database và quy trình setup.
+	</Card>
+	<Card title="Tiến độ (Tasks)" icon="list-format">
+		Theo dõi Roadmap, kế hoạch triển khai và backlog công việc.
+	</Card>
+	<Card title="Vận hành (Ops)" icon="setting">
+		Hướng dẫn Deployment, Incident Management và Checklists.
+	</Card>
+	<Card title="Nhật ký (Logs)" icon="document">
+		Lịch sử phân tích và các quyết định quan trọng theo thời gian.
+	</Card>
+</CardGrid>
